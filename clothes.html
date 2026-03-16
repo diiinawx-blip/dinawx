@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Одежда - Бренд одежды</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+  }
+
+  header {
+    background-color: #222;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 2em;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  h2 {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .item {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 15px;
+    width: 300px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .item img {
+    width: 100%;
+    height: auto;
+  }
+
+  .item-details {
+    padding: 15px;
+    flex: 1;
+  }
+
+  .item-title {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+  }
+
+  .item-price {
+    color: #e91e63;
+    font-weight: bold;
+    font-size: 1.1em;
+  }
+
+  footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+  }
+
+  @media(max-width: 1000px) {
+    .container {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>DIWX</h1>
+  <h1>бренд одежды</h1>
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="clothes.html">Одежда</a>
+  </nav>
+</header>
+
+<h2>Наши товары</h2>
+<style>
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 120px; 
+}
+
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  width: 200px; 
+  text-align: center;
+}
+
+
+.item img {
+  width: 100px; 
+  height: 100px;
+  object-fit: contain;
+}
+
+
+.item-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  height: 50px; 
+  margin-top: 20px;
+}
+
+
+.item-title {
+  font-weight: bold;
+}
+
+.item-price {
+  font-weight: bold;
+}
+</style>
+<div class="container">
+  <!-- Товар 1 -->
+  <div class="item">
+    <img src="https://img.freepik.com/premium-photo/png-jacket-mockup-transparent-design_53876-923875.jpg?semt=ais_hybrid&w=740" alt="Куртка" />
+    <div class="item-details">
+      <div class="item-title">Куртка</div>
+      <div class="item-price">от 3000 руб.</div>
+    </div>
+  </div>
+  <!-- Товар 2 -->
+  <div class="item">
+    <img src="https://img.freepik.com/premium-photo/jeans-background-jeans-white-isolated-background-top-view_262730-1043.jpg?semt=ais_hybrid&w=740" alt="Джинсы"  />
+    <div class="item-details">
+      <div class="item-title">Классические джинсы</div>
+      <div class="item-price">от 2500 руб.</div>
+    </div>
+  </div>
+  <!-- Товар 3 -->
+  <div class="item">
+    <img src="https://avatars.mds.yandex.net/i?id=30f9a14ce25f1eff4469ad436cccdd7c57ed2319-12625475-images-thumbs&n=13" alt="Легкая футболка" />
+    <div class="item-details">
+      <div class="item-title">Легкая футболка</div>
+      <div class="item-price">от 1500 руб.</div>
+    </div>
+  </div>
+<!-- Товар 4 -->
+  <div class="item">
+    <img src="https://avatars.mds.yandex.net/i?id=839ad95b112ce70aa4b32bed07f6ec1544050bc2-5156037-images-thumbs&n=13" alt="Худи" />
+    <div class="item-details">
+      <div class="item-title">Зип-худи</div>
+      <div class="item-price">от 2500 руб.</div>
+    </div>
+  </div>
+<!-- Товар 5 -->
+  <div class="item">
+    <img src="https://avatars.mds.yandex.net/i?id=eaa4da40613ac72e212fdbc8c941a4dfbf7d3eb7-5233448-images-thumbs&n=13"alt="Лонгсливы" />
+    <div class="item-details">
+      <div class="item-title">Лонгсливы</div>
+      <div class="item-price">от 1800 руб.</div>
+    </div>
+  </div>
+<!-- Товар 6 -->
+  <div class="item">
+    <img src="https://yandex-images.clstorage.net/RLkG51215/4e4f5cY-OYzD/eKzLAACMyPKcW4rbNgL0y-y8ZctHJq1HuPBBrqCg09EZsWwG-eiQIPsDB3-hj767obWh0jkJKtiWuxSSj0mIk3m4D2QhKU0mvc7KWwZS1R44jXQO52N845019e4AFWbhr8L7kaurN8OJoWXIUCqrC6T0YENIf8y8xhwCgAvZLwD6rhgQBt958Kr5C7mGM8UcLE9U3-dRTzRcFIWI0rDBho8TSyFLGuQRKpK3uiKZO_qklVUg2o096kWNMrAI2_4CWn7I0qTtCCNaqGgox9JU744dVSyFQh0WvcdXiOGR03YeASkQGwokAJhD92rQKJmJ1-eGMgkdDsrn7VLAOistYalN61Fkf0rQ-il46VQQVl_t3aWNhJANda9VRhnjsCKlvEMa80nqldPbE8RYgzroyIfHBMEorU86d5wBQ5qIryNZrdsCJx9boUr5GHp2EzXdT262nfVD7HXdt2W7cFOC1NzieyFp-ZWyG5K3SSKLy0r2ByXDGkyuC7f-UKKoWV8hOIy5o3QsqeKa2bv7VQD0Xl1eRs03U41WfYVFi8BzstYNofgg6xgX8gqRlMsw26m5ZNRFsLo-Dxr3v_GxWcncIAqu-TBUPJng6quLmydBtG-P_rcdFwI_BM335ttTw7FVrGFoE-l61QCJAhYrIZma-bYU5YKZHRwo1r4wMmuL7dF7DglgVIz7E9j5WfrGsNZMbj7kDWWRnVcNdcQq0COgpY5BaOE6mFdTCqH2SbKK21p2lafjKizey7QvMyOJST4BKNwZUCf8W9DIWCv5hDOE7H3NRS4mw79lHiY1mtBi40TucHkzm1gnYbnCFFrTmKqphFaEEVi8bink3-Az-2oOo5s9eIC27jvyOyg6qHSjxF4cLkZdFwGv5040VikwoYDF7GBo0zlJp0K7UUXKkDorm7TEZ6PJPmwahy7isKmoPRPpzclgJEzYI4ioSFmUcef-frzkPXdzf_cdRQYbw" alt="Спортивные штаны" />
+    <div class="item-details">
+      <div class="item-title">Спортивные штаны</div>
+      <div class="item-price">от 2000 руб.</div>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>&copy; 2026 "DIWX" бренд одежды. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
